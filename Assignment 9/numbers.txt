@@ -1,0 +1,17 @@
+#include <fstream>
+#include <iostream> 
+using namespace std;
+int main) {
+ifstream inFile("numbers.txt");
+if (!inFile.is_open()) {
+cerr << "Could not open numbers.txt." << endl; 
+return 1;
+}
+int number;
+long long sum = 0;
+while (inFile >> number) {
+sum += number;
+}
+cout << "Sum: " < sum < endl; 
+return 0;
+}
